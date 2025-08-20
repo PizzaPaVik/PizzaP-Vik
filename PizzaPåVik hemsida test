@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>PizzapåVik – Meny & Öppettider</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      /* Hampagrön bakgrund med svart toning ovanpå */
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), #2e7d32;
+      color: #fff; /* All text blir vit */
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 40px 20px;
+      background-color: #000; /* Helt svart bakgrund */
+      border: 2px solid #fff; /* Vit ram runt hela menyn */
+      border-radius: 16px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.6);
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 3em;
+      color: #fff; /* Rubriken blir vit */
+      margin: 0 0 20px 0;
+      font-family: "Georgia", serif;
+      text-shadow: 0 0 8px #333;
+    }
+
+    .menu {
+      margin-top: 20px;
+    }
+
+    .pizza-card {
+      background: 
+        linear-gradient(145deg, #000000, #111111), /* Subtil bakgrundsgradient */
+        linear-gradient(to top left, rgba(255,255,255,0.05), rgba(255,255,255,0) 50%); /* Glans-effekt */
+      border-radius: 10px;
+      padding: 15px;
+      margin: 15px 0;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+      color: #fff;
+      background-blend-mode: overlay; /* Blandar glansen med bakgrunden */
+    }
+
+    .pizza-card h3 {
+      margin: 0 0 10px 0;
+      font-size: 1.4em;
+    }
+
+    .pizza-card p {
+      margin: 0;
+      font-size: 1.1em;
+    }
+
+    .oppettider {
+      margin-top: 40px;
+      background: 
+        linear-gradient(145deg, #000000, #111111),
+        linear-gradient(to top left, rgba(255,255,255,0.05), rgba(255,255,255,0) 50%);
+      border: 2px solid #fff; /* Vit ram runt öppettider */
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.6); /* Djupare skugga */
+      color: #fff;
+      background-blend-mode: overlay;
+    }
+
+    .oppettider h2 {
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>PizzapåVik</h1>
+    </div>
+
+    <div class="menu">
+      <div class="pizza-card">
+        <h3>Den Första</h3>
+        <p>Tomatsås, ost – 120 kr</p>
+      </div>
+      <div class="pizza-card">
+        <h3>Den Unge</h3>
+        <p>Tomatsås, ost, skinka – 130 kr</p>
+      </div>
+      <div class="pizza-card">
+        <h3>Den Onde</h3>
+        <p>Tomatsås, ost, korv, nduja, chili flakes, rostade hampafrön – 140 kr</p>
+      </div>
+      <div class="pizza-card">
+        <h3>Den Fule</h3>
+        <p>Tomatsås, ost, sardeller, kapris – 140 kr</p>
+      </div>
+      <div class="pizza-card">
+        <h3>Den Vite</h3>
+        <p>Färskost, ost, champinjoner, parmesan, ruccola, svartpeppar, skalade hampafrön – 140 kr</p>
+      </div>
+      <div class="pizza-card">
+        <h3>Den Gröne</h3>
+        <p>Tomatsås, ost, parmesan, hampapesto, rostade hampafrön – 140 kr</p>
+      </div>
+      <div class="pizza-card">
+        <h3>Den Siste</h3>
+        <p>Tomatsås, ost, rödlök, kycklingkebab, rostade hampafrön – 140 kr</p>
+      </div>
+      <div class="pizza-card">
+        <h3>Den Gode</h3>
+        <p>Nutella, banan, skalade hampafrön – 150 kr</p>
+      </div>
+    </div>
+
+    <div class="oppettider">
+      <h2>Öppettider</h2>
+      <p>Söndagar: 16:30 – 19:30</p>
+    </div>
+  </div>
+</body>
+</html>
+
+
+
